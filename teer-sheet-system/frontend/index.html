@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Teer Sheet Analyzer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <h2>Shillong Teer – Verified Sheet System</h2>
+  <input type="file" id="files" multiple accept="image/*">
+  <button onclick="uploadImages()">Upload Sheets</button>
+  <table>
+    <thead>
+      <tr><th>Number</th><th>Amount (₹)</th><th>Status</th></tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+  <div class="total" id="grandTotal">TO: ₹0</div>
+  <button onclick="exportCSV()">Export Excel</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
